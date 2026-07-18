@@ -1,0 +1,14 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/clk_div.v,1784388879,verilog,,D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/debounce.v,,clk_div,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/debounce.v,1784388879,verilog,,D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/edge_det.v,,debounce,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/edge_det.v,1784388879,verilog,,D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/mag_compare.v,,edge_det,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/mag_compare.v,1784388879,verilog,,D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/mux_n.v,,mag_compare,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/mux_n.v,1784388879,verilog,,D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_controller_core.v,,mux_n,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_controller_core.v,1784388687,verilog,,D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_gen.v,,pwm_controller_core,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_controller_top.v,1784389756,verilog,,,,pwm_controller_top,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_gen.v,1784388879,verilog,,D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/seg_scan.v,,pwm_gen,,,,,,,,
+D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/seg_scan.v,1784388910,verilog,,D:/Users/priya/PWM_motor speed controller/PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_controller_top.v,,seg_scan,,,,,,,,

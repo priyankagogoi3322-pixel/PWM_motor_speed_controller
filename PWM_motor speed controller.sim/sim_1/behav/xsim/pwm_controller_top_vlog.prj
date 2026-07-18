@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/clk_div.v" \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/debounce.v" \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/edge_det.v" \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/mag_compare.v" \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/mux_n.v" \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_controller_core.v" \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_gen.v" \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/seg_scan.v" \
+"../../../../PWM_motor speed controller.srcs/sources_1/imports/pwm/pwm_controller_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
